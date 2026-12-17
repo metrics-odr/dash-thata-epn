@@ -1,5 +1,5 @@
 {
-  "gerado_em": "16/12/2026 10:45",
+  "gerado_em": "16/12/2026 23:59",
   "hoje": "2026-12-16",
   "periodo_dados": {
     "de": "2026-07-06",
@@ -9,7 +9,7 @@
     "cac": 0.0,
     "roas": 0.0
   },
-  "ticket_medio_geral": 64.32,
+  "ticket_medio_geral": 64.34,
   "periodos": {
     "hoje": {
       "de": "2026-12-16",
@@ -20,8 +20,8 @@
         "cliques": 202.0,
         "pv": 167.0,
         "ck": 16.0,
-        "vendas": 6,
-        "fat": 330.0,
+        "vendas": 12,
+        "fat": 746.52,
         "cpm": 17.06,
         "ctr": 0.0171,
         "cpc": 1.0,
@@ -29,11 +29,11 @@
         "cr": 0.8267,
         "cpic": 12.61,
         "vischk": 0.0958,
-        "convchk": 0.375,
-        "convlp": 0.0359,
-        "cac": 33.62,
-        "roas": 1.64,
-        "ticket": 55.0
+        "convchk": 0.75,
+        "convlp": 0.0719,
+        "cac": 16.81,
+        "roas": 3.7,
+        "ticket": 62.21
       },
       "ads": {
         "gasto": 201.72,
@@ -41,8 +41,8 @@
         "cliques": 202.0,
         "pv": 167.0,
         "ck": 16.0,
-        "vendas": 6,
-        "fat": 330.0,
+        "vendas": 12,
+        "fat": 746.52,
         "cpm": 17.06,
         "ctr": 0.0171,
         "cpc": 1.0,
@@ -50,11 +50,11 @@
         "cr": 0.8267,
         "cpic": 12.61,
         "vischk": 0.0958,
-        "convchk": 0.375,
-        "convlp": 0.0359,
-        "cac": 33.62,
-        "roas": 1.64,
-        "ticket": 55.0
+        "convchk": 0.75,
+        "convlp": 0.0719,
+        "cac": 16.81,
+        "roas": 3.7,
+        "ticket": 62.21
       },
       "campanhas": [
         {
@@ -64,8 +64,8 @@
           "cliques": 89.0,
           "pv": 70.0,
           "ck": 8.0,
-          "vendas": 3,
-          "fat": 165.0,
+          "vendas": 4,
+          "fat": 306.52,
           "cpm": 12.37,
           "ctr": 0.0148,
           "cpc": 0.83,
@@ -73,11 +73,11 @@
           "cr": 0.7865,
           "cpic": 9.28,
           "vischk": 0.1143,
-          "convchk": 0.375,
-          "convlp": 0.0429,
-          "cac": 24.75,
-          "roas": 2.22,
-          "ticket": 55.0
+          "convchk": 0.5,
+          "convlp": 0.0571,
+          "cac": 18.56,
+          "roas": 4.13,
+          "ticket": 76.63
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-11 | Escala | CostCap | Ads Isolados",
@@ -86,8 +86,8 @@
           "cliques": 36.0,
           "pv": 29.0,
           "ck": 2.0,
-          "vendas": 0,
-          "fat": 0.0,
+          "vendas": 3,
+          "fat": 165.0,
           "cpm": 21.72,
           "ctr": 0.0155,
           "cpc": 1.4,
@@ -95,11 +95,11 @@
           "cr": 0.8056,
           "cpic": 25.26,
           "vischk": 0.069,
-          "convchk": 0.0,
-          "convlp": 0.0,
-          "cac": null,
-          "roas": 0.0,
-          "ticket": null
+          "convchk": 1.5,
+          "convlp": 0.1034,
+          "cac": 16.84,
+          "roas": 3.27,
+          "ticket": 55.0
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
@@ -108,8 +108,8 @@
           "cliques": 45.0,
           "pv": 39.0,
           "ck": 4.0,
-          "vendas": 3,
-          "fat": 165.0,
+          "vendas": 4,
+          "fat": 220.0,
           "cpm": 21.4,
           "ctr": 0.022,
           "cpc": 0.97,
@@ -117,10 +117,10 @@
           "cr": 0.8667,
           "cpic": 10.92,
           "vischk": 0.1026,
-          "convchk": 0.75,
-          "convlp": 0.0769,
-          "cac": 14.56,
-          "roas": 3.78,
+          "convchk": 1.0,
+          "convlp": 0.1026,
+          "cac": 10.92,
+          "roas": 5.04,
           "ticket": 55.0
         },
         {
@@ -130,8 +130,8 @@
           "cliques": 28.0,
           "pv": 26.0,
           "ck": 2.0,
-          "vendas": 0,
-          "fat": 0.0,
+          "vendas": 1,
+          "fat": 55.0,
           "cpm": 22.77,
           "ctr": 0.0205,
           "cpc": 1.11,
@@ -139,11 +139,11 @@
           "cr": 0.9286,
           "cpic": 15.53,
           "vischk": 0.0769,
-          "convchk": 0.0,
-          "convlp": 0.0,
-          "cac": null,
-          "roas": 0.0,
-          "ticket": null
+          "convchk": 0.5,
+          "convlp": 0.0385,
+          "cac": 31.06,
+          "roas": 1.77,
+          "ticket": 55.0
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-20 | AD 1-1-1 - AD82-V3",
@@ -1952,6 +1952,24 @@
       ],
       "top_anuncios": [
         {
+          "nome": "AD37",
+          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
+          "conjunto": "AUTO | ALL | Aberto Adv",
+          "gasto": 17.09,
+          "vendas": 2,
+          "cac": 8.55,
+          "roas": 11.5
+        },
+        {
+          "nome": "AD80",
+          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-26 | Repescagem 10 | 37-82v8-80-52v5-83v4",
+          "conjunto": "AUTO | ALL | Aberto Adv",
+          "gasto": 7.64,
+          "vendas": 1,
+          "cac": 7.64,
+          "roas": 7.2
+        },
+        {
           "nome": "AD92",
           "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
           "conjunto": "AUTO | ALL | Aberto Adv",
@@ -1962,51 +1980,24 @@
         },
         {
           "nome": "AD52-V5",
-          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
-          "conjunto": "AUTO | ALL | Aberto Adv",
-          "gasto": 33.08,
-          "vendas": 2,
-          "cac": 16.54,
-          "roas": 3.32
-        },
-        {
-          "nome": "AD37",
-          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
-          "conjunto": "AUTO | ALL | Aberto Adv",
-          "gasto": 17.09,
-          "vendas": 1,
-          "cac": 17.09,
-          "roas": 3.22
-        },
-        {
-          "nome": "AD80",
-          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
-          "conjunto": "AUTO | ALL | Aberto Adv",
-          "gasto": 51.34,
-          "vendas": 2,
-          "cac": 25.67,
-          "roas": 2.14
-        },
-        {
-          "nome": "AD52-V5",
           "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-11 | Escala | CostCap | Ads Isolados",
           "conjunto": "AUTO | ALL | Aberto Adv | 52v5",
           "gasto": 32.4,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
+          "vendas": 3,
+          "cac": 10.8,
+          "roas": 5.09
+        },
+        {
+          "nome": "AD52-V5",
+          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
+          "conjunto": "AUTO | ALL | Aberto Adv",
+          "gasto": 33.08,
+          "vendas": 3,
+          "cac": 11.03,
+          "roas": 4.99
         }
       ],
       "piores_anuncios": [
-        {
-          "nome": "AD80",
-          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-26 | Repescagem 10 | 37-82v8-80-52v5-83v4",
-          "conjunto": "AUTO | ALL | Aberto Adv",
-          "gasto": 7.64,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
         {
           "nome": "AD83-V4",
           "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
@@ -2039,6 +2030,15 @@
           "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
           "conjunto": "AUTO | ALL | Aberto Adv",
           "gasto": 0.19,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
+        },
+        {
+          "nome": "AD37",
+          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-26 | Repescagem 10 | 37-82v8-80-52v5-83v4",
+          "conjunto": "AUTO | ALL | Aberto Adv",
+          "gasto": 4.78,
           "vendas": 0,
           "cac": null,
           "roas": 0.0
@@ -4088,8 +4088,8 @@
         "cliques": 1786.0,
         "pv": 1638.0,
         "ck": 106.0,
-        "vendas": 23,
-        "fat": 1480.99,
+        "vendas": 29,
+        "fat": 1897.51,
         "cpm": 13.39,
         "ctr": 0.015,
         "cpc": 0.89,
@@ -4097,11 +4097,11 @@
         "cr": 0.9171,
         "cpic": 15.03,
         "vischk": 0.0647,
-        "convchk": 0.217,
-        "convlp": 0.014,
-        "cac": 69.27,
-        "roas": 0.93,
-        "ticket": 64.39
+        "convchk": 0.2736,
+        "convlp": 0.0177,
+        "cac": 54.94,
+        "roas": 1.19,
+        "ticket": 65.43
       },
       "ads": {
         "gasto": 1593.23,
@@ -4109,8 +4109,8 @@
         "cliques": 1786.0,
         "pv": 1638.0,
         "ck": 106.0,
-        "vendas": 23,
-        "fat": 1480.99,
+        "vendas": 29,
+        "fat": 1897.51,
         "cpm": 13.39,
         "ctr": 0.015,
         "cpc": 0.89,
@@ -4118,11 +4118,11 @@
         "cr": 0.9171,
         "cpic": 15.03,
         "vischk": 0.0647,
-        "convchk": 0.217,
-        "convlp": 0.014,
-        "cac": 69.27,
-        "roas": 0.93,
-        "ticket": 64.39
+        "convchk": 0.2736,
+        "convlp": 0.0177,
+        "cac": 54.94,
+        "roas": 1.19,
+        "ticket": 65.43
       },
       "campanhas": [
         {
@@ -4132,8 +4132,8 @@
           "cliques": 669.0,
           "pv": 624.0,
           "ck": 33.0,
-          "vendas": 8,
-          "fat": 655.99,
+          "vendas": 9,
+          "fat": 797.51,
           "cpm": 8.87,
           "ctr": 0.0116,
           "cpc": 0.77,
@@ -4141,11 +4141,11 @@
           "cr": 0.9327,
           "cpic": 15.53,
           "vischk": 0.0529,
-          "convchk": 0.2424,
-          "convlp": 0.0128,
-          "cac": 64.08,
-          "roas": 1.28,
-          "ticket": 82.0
+          "convchk": 0.2727,
+          "convlp": 0.0144,
+          "cac": 56.96,
+          "roas": 1.56,
+          "ticket": 88.61
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-11 | Escala | CostCap | Ads Isolados",
@@ -4154,8 +4154,8 @@
           "cliques": 477.0,
           "pv": 437.0,
           "ck": 33.0,
-          "vendas": 3,
-          "fat": 165.0,
+          "vendas": 6,
+          "fat": 330.0,
           "cpm": 15.28,
           "ctr": 0.0164,
           "cpc": 0.93,
@@ -4163,10 +4163,10 @@
           "cr": 0.9161,
           "cpic": 13.46,
           "vischk": 0.0755,
-          "convchk": 0.0909,
-          "convlp": 0.0069,
-          "cac": 148.05,
-          "roas": 0.37,
+          "convchk": 0.1818,
+          "convlp": 0.0137,
+          "cac": 74.03,
+          "roas": 0.74,
           "ticket": 55.0
         },
         {
@@ -4176,8 +4176,8 @@
           "cliques": 342.0,
           "pv": 310.0,
           "ck": 22.0,
-          "vendas": 10,
-          "fat": 550.0,
+          "vendas": 11,
+          "fat": 605.0,
           "cpm": 21.54,
           "ctr": 0.0204,
           "cpc": 1.06,
@@ -4185,10 +4185,10 @@
           "cr": 0.9064,
           "cpic": 16.41,
           "vischk": 0.071,
-          "convchk": 0.4545,
-          "convlp": 0.0323,
-          "cac": 36.11,
-          "roas": 1.52,
+          "convchk": 0.5,
+          "convlp": 0.0355,
+          "cac": 32.83,
+          "roas": 1.68,
           "ticket": 55.0
         },
         {
@@ -4198,8 +4198,8 @@
           "cliques": 252.0,
           "pv": 228.0,
           "ck": 14.0,
-          "vendas": 2,
-          "fat": 110.0,
+          "vendas": 3,
+          "fat": 165.0,
           "cpm": 17.64,
           "ctr": 0.0187,
           "cpc": 0.94,
@@ -4207,10 +4207,10 @@
           "cr": 0.9048,
           "cpic": 16.95,
           "vischk": 0.0614,
-          "convchk": 0.1429,
-          "convlp": 0.0088,
-          "cac": 118.65,
-          "roas": 0.46,
+          "convchk": 0.2143,
+          "convlp": 0.0132,
+          "cac": 79.1,
+          "roas": 0.7,
           "ticket": 55.0
         },
         {
@@ -6047,34 +6047,25 @@
           "roas": 1.73
         },
         {
-          "nome": "AD92",
-          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
+          "nome": "AD37",
+          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
           "conjunto": "AUTO | ALL | Aberto Adv",
-          "gasto": 131.54,
+          "gasto": 161.3,
           "vendas": 3,
-          "cac": 43.85,
-          "roas": 1.25
+          "cac": 53.77,
+          "roas": 1.56
         },
         {
           "nome": "AD52-V5",
           "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
           "conjunto": "AUTO | ALL | Aberto Adv",
           "gasto": 227.56,
-          "vendas": 5,
-          "cac": 45.51,
-          "roas": 1.21
+          "vendas": 6,
+          "cac": 37.93,
+          "roas": 1.45
         }
       ],
       "piores_anuncios": [
-        {
-          "nome": "AD80",
-          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-26 | Repescagem 10 | 37-82v8-80-52v5-83v4",
-          "conjunto": "AUTO | ALL | Aberto Adv",
-          "gasto": 63.64,
-          "vendas": 0,
-          "cac": null,
-          "roas": 0.0
-        },
         {
           "nome": "AD83-V4",
           "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
@@ -6110,6 +6101,15 @@
           "vendas": 0,
           "cac": null,
           "roas": 0.0
+        },
+        {
+          "nome": "AD52-V5",
+          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-26 | Repescagem 10 | 37-82v8-80-52v5-83v4",
+          "conjunto": "AUTO | ALL | Aberto Adv",
+          "gasto": 122.32,
+          "vendas": 0,
+          "cac": null,
+          "roas": 0.0
         }
       ]
     },
@@ -6122,8 +6122,8 @@
         "cliques": 4872.0,
         "pv": 4540.0,
         "ck": 414.0,
-        "vendas": 92,
-        "fat": 6147.19,
+        "vendas": 98,
+        "fat": 6563.71,
         "cpm": 13.51,
         "ctr": 0.015,
         "cpc": 0.9,
@@ -6131,11 +6131,11 @@
         "cr": 0.9319,
         "cpic": 10.63,
         "vischk": 0.0912,
-        "convchk": 0.2101,
-        "convlp": 0.0192,
-        "cac": 47.84,
-        "roas": 1.4,
-        "ticket": 66.82
+        "convchk": 0.2246,
+        "convlp": 0.0205,
+        "cac": 44.91,
+        "roas": 1.49,
+        "ticket": 66.98
       },
       "ads": {
         "gasto": 4401.37,
@@ -6143,8 +6143,8 @@
         "cliques": 4872.0,
         "pv": 4540.0,
         "ck": 414.0,
-        "vendas": 87,
-        "fat": 5776.29,
+        "vendas": 93,
+        "fat": 6192.81,
         "cpm": 13.51,
         "ctr": 0.015,
         "cpc": 0.9,
@@ -6152,11 +6152,11 @@
         "cr": 0.9319,
         "cpic": 10.63,
         "vischk": 0.0912,
-        "convchk": 0.2101,
-        "convlp": 0.0192,
-        "cac": 50.59,
-        "roas": 1.31,
-        "ticket": 66.39
+        "convchk": 0.2246,
+        "convlp": 0.0205,
+        "cac": 47.33,
+        "roas": 1.41,
+        "ticket": 66.59
       },
       "campanhas": [
         {
@@ -6166,8 +6166,8 @@
           "cliques": 1932.0,
           "pv": 1807.0,
           "ck": 154.0,
-          "vendas": 30,
-          "fat": 2082.44,
+          "vendas": 31,
+          "fat": 2223.96,
           "cpm": 9.74,
           "ctr": 0.0122,
           "cpc": 0.8,
@@ -6175,11 +6175,11 @@
           "cr": 0.9353,
           "cpic": 10.06,
           "vischk": 0.0852,
-          "convchk": 0.1948,
-          "convlp": 0.0166,
-          "cac": 51.62,
-          "roas": 1.34,
-          "ticket": 69.41
+          "convchk": 0.2013,
+          "convlp": 0.0172,
+          "cac": 49.95,
+          "roas": 1.44,
+          "ticket": 71.74
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-11 | Escala | CostCap | Ads Isolados",
@@ -6188,8 +6188,8 @@
           "cliques": 1086.0,
           "pv": 1011.0,
           "ck": 96.0,
-          "vendas": 19,
-          "fat": 1304.03,
+          "vendas": 22,
+          "fat": 1469.03,
           "cpm": 15.86,
           "ctr": 0.0154,
           "cpc": 1.03,
@@ -6197,11 +6197,11 @@
           "cr": 0.9309,
           "cpic": 11.61,
           "vischk": 0.095,
-          "convchk": 0.1979,
-          "convlp": 0.0188,
-          "cac": 58.66,
-          "roas": 1.17,
-          "ticket": 68.63
+          "convchk": 0.2292,
+          "convlp": 0.0218,
+          "cac": 50.66,
+          "roas": 1.32,
+          "ticket": 66.77
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
@@ -6210,8 +6210,8 @@
           "cliques": 1151.0,
           "pv": 1047.0,
           "ck": 99.0,
-          "vendas": 28,
-          "fat": 1797.07,
+          "vendas": 29,
+          "fat": 1852.07,
           "cpm": 17.45,
           "ctr": 0.019,
           "cpc": 0.92,
@@ -6219,11 +6219,11 @@
           "cr": 0.9096,
           "cpic": 10.67,
           "vischk": 0.0946,
-          "convchk": 0.2828,
-          "convlp": 0.0267,
-          "cac": 37.73,
-          "roas": 1.7,
-          "ticket": 64.18
+          "convchk": 0.2929,
+          "convlp": 0.0277,
+          "cac": 36.42,
+          "roas": 1.75,
+          "ticket": 63.86
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-26 | Repescagem 10 | 37-82v8-80-52v5-83v4",
@@ -6232,8 +6232,8 @@
           "cliques": 653.0,
           "pv": 633.0,
           "ck": 60.0,
-          "vendas": 10,
-          "fat": 592.75,
+          "vendas": 11,
+          "fat": 647.75,
           "cpm": 18.85,
           "ctr": 0.0192,
           "cpc": 0.98,
@@ -6241,11 +6241,11 @@
           "cr": 0.9694,
           "cpic": 10.71,
           "vischk": 0.0948,
-          "convchk": 0.1667,
-          "convlp": 0.0158,
-          "cac": 64.28,
-          "roas": 0.92,
-          "ticket": 59.27
+          "convchk": 0.1833,
+          "convlp": 0.0174,
+          "cac": 58.43,
+          "roas": 1.01,
+          "ticket": 58.89
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-20 | AD 1-1-1 - AD82-V3",
@@ -8085,18 +8085,18 @@
           "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
           "conjunto": "AUTO | ALL | Aberto Adv",
           "gasto": 474.32,
-          "vendas": 14,
-          "cac": 33.88,
-          "roas": 1.89
+          "vendas": 15,
+          "cac": 31.62,
+          "roas": 2.01
         },
         {
-          "nome": "AD83-V4",
-          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
-          "conjunto": "AUTO | ALL | Aberto Adv",
-          "gasto": 193.33,
-          "vendas": 6,
-          "cac": 32.22,
-          "roas": 1.71
+          "nome": "AD52-V5",
+          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-11 | Escala | CostCap | Ads Isolados",
+          "conjunto": "AUTO | ALL | Aberto Adv | 52v5",
+          "gasto": 482.25,
+          "vendas": 12,
+          "cac": 40.19,
+          "roas": 1.73
         }
       ],
       "piores_anuncios": [
@@ -8156,8 +8156,8 @@
         "cliques": 8447.0,
         "pv": 7891.0,
         "ck": 717.0,
-        "vendas": 166,
-        "fat": 11131.59,
+        "vendas": 172,
+        "fat": 11548.11,
         "cpm": 13.58,
         "ctr": 0.0147,
         "cpc": 0.92,
@@ -8165,11 +8165,11 @@
         "cr": 0.9342,
         "cpic": 10.88,
         "vischk": 0.0909,
-        "convchk": 0.219,
-        "convlp": 0.0199,
-        "cac": 46.98,
-        "roas": 1.43,
-        "ticket": 67.06
+        "convchk": 0.2273,
+        "convlp": 0.0207,
+        "cac": 45.34,
+        "roas": 1.48,
+        "ticket": 67.14
       },
       "ads": {
         "gasto": 7798.15,
@@ -8177,8 +8177,8 @@
         "cliques": 8447.0,
         "pv": 7891.0,
         "ck": 717.0,
-        "vendas": 157,
-        "fat": 10540.69,
+        "vendas": 163,
+        "fat": 10957.21,
         "cpm": 13.58,
         "ctr": 0.0147,
         "cpc": 0.92,
@@ -8186,11 +8186,11 @@
         "cr": 0.9342,
         "cpic": 10.88,
         "vischk": 0.0909,
-        "convchk": 0.219,
-        "convlp": 0.0199,
-        "cac": 49.67,
-        "roas": 1.35,
-        "ticket": 67.14
+        "convchk": 0.2273,
+        "convlp": 0.0207,
+        "cac": 47.84,
+        "roas": 1.41,
+        "ticket": 67.22
       },
       "campanhas": [
         {
@@ -8200,8 +8200,8 @@
           "cliques": 2649.0,
           "pv": 2432.0,
           "ck": 200.0,
-          "vendas": 51,
-          "fat": 3366.68,
+          "vendas": 52,
+          "fat": 3421.68,
           "cpm": 11.27,
           "ctr": 0.0142,
           "cpc": 0.8,
@@ -8209,11 +8209,11 @@
           "cr": 0.9181,
           "cpic": 10.54,
           "vischk": 0.0822,
-          "convchk": 0.255,
-          "convlp": 0.021,
-          "cac": 41.34,
-          "roas": 1.6,
-          "ticket": 66.01
+          "convchk": 0.26,
+          "convlp": 0.0214,
+          "cac": 40.55,
+          "roas": 1.62,
+          "ticket": 65.8
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
@@ -8222,8 +8222,8 @@
           "cliques": 2131.0,
           "pv": 1988.0,
           "ck": 172.0,
-          "vendas": 34,
-          "fat": 2390.09,
+          "vendas": 35,
+          "fat": 2531.61,
           "cpm": 9.86,
           "ctr": 0.0121,
           "cpc": 0.81,
@@ -8231,11 +8231,11 @@
           "cr": 0.9329,
           "cpic": 10.08,
           "vischk": 0.0865,
-          "convchk": 0.1977,
-          "convlp": 0.0171,
-          "cac": 50.98,
-          "roas": 1.38,
-          "ticket": 70.3
+          "convchk": 0.2035,
+          "convlp": 0.0176,
+          "cac": 49.52,
+          "roas": 1.46,
+          "ticket": 72.33
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-26 | Repescagem 10 | 37-82v8-80-52v5-83v4",
@@ -8244,8 +8244,8 @@
           "cliques": 1200.0,
           "pv": 1171.0,
           "ck": 110.0,
-          "vendas": 23,
-          "fat": 1481.82,
+          "vendas": 24,
+          "fat": 1536.82,
           "cpm": 17.11,
           "ctr": 0.0183,
           "cpc": 0.93,
@@ -8253,11 +8253,11 @@
           "cr": 0.9758,
           "cpic": 10.19,
           "vischk": 0.0939,
-          "convchk": 0.2091,
-          "convlp": 0.0196,
-          "cac": 48.74,
-          "roas": 1.32,
-          "ticket": 64.43
+          "convchk": 0.2182,
+          "convlp": 0.0205,
+          "cac": 46.71,
+          "roas": 1.37,
+          "ticket": 64.03
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-11 | Escala | CostCap | Ads Isolados",
@@ -8266,8 +8266,8 @@
           "cliques": 1086.0,
           "pv": 1011.0,
           "ck": 96.0,
-          "vendas": 19,
-          "fat": 1304.03,
+          "vendas": 22,
+          "fat": 1469.03,
           "cpm": 15.86,
           "ctr": 0.0154,
           "cpc": 1.03,
@@ -8275,11 +8275,11 @@
           "cr": 0.9309,
           "cpic": 11.61,
           "vischk": 0.095,
-          "convchk": 0.1979,
-          "convlp": 0.0188,
-          "cac": 58.66,
-          "roas": 1.17,
-          "ticket": 68.63
+          "convchk": 0.2292,
+          "convlp": 0.0218,
+          "cac": 50.66,
+          "roas": 1.32,
+          "ticket": 66.77
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-23 | Teste de Ads 27",
@@ -10119,9 +10119,9 @@
           "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
           "conjunto": "AUTO | ALL | Aberto Adv",
           "gasto": 610.56,
-          "vendas": 18,
-          "cac": 33.92,
-          "roas": 1.98
+          "vendas": 19,
+          "cac": 32.13,
+          "roas": 2.07
         },
         {
           "nome": "AD83-V4",
@@ -10190,8 +10190,8 @@
         "cliques": 16686.0,
         "pv": 15517.0,
         "ck": 1499.0,
-        "vendas": 337,
-        "fat": 23355.35,
+        "vendas": 343,
+        "fat": 23771.87,
         "cpm": 15.6,
         "ctr": 0.0163,
         "cpc": 0.96,
@@ -10199,11 +10199,11 @@
         "cr": 0.9299,
         "cpic": 10.66,
         "vischk": 0.0966,
-        "convchk": 0.2121,
-        "convlp": 0.0205,
-        "cac": 47.4,
-        "roas": 1.46,
-        "ticket": 69.3
+        "convchk": 0.2161,
+        "convlp": 0.0209,
+        "cac": 46.57,
+        "roas": 1.49,
+        "ticket": 69.31
       },
       "ads": {
         "gasto": 15974.44,
@@ -10211,8 +10211,8 @@
         "cliques": 16686.0,
         "pv": 15517.0,
         "ck": 1499.0,
-        "vendas": 318,
-        "fat": 22126.14,
+        "vendas": 324,
+        "fat": 22542.66,
         "cpm": 15.6,
         "ctr": 0.0163,
         "cpc": 0.96,
@@ -10220,10 +10220,10 @@
         "cr": 0.9299,
         "cpic": 10.66,
         "vischk": 0.0966,
-        "convchk": 0.2121,
-        "convlp": 0.0205,
-        "cac": 50.23,
-        "roas": 1.39,
+        "convchk": 0.2161,
+        "convlp": 0.0209,
+        "cac": 49.3,
+        "roas": 1.41,
         "ticket": 69.58
       },
       "campanhas": [
@@ -10234,8 +10234,8 @@
           "cliques": 3125.0,
           "pv": 2855.0,
           "ck": 239.0,
-          "vendas": 60,
-          "fat": 4084.33,
+          "vendas": 61,
+          "fat": 4139.33,
           "cpm": 11.25,
           "ctr": 0.0141,
           "cpc": 0.8,
@@ -10243,11 +10243,11 @@
           "cr": 0.9136,
           "cpic": 10.45,
           "vischk": 0.0837,
-          "convchk": 0.251,
-          "convlp": 0.021,
-          "cac": 41.62,
-          "roas": 1.64,
-          "ticket": 68.07
+          "convchk": 0.2552,
+          "convlp": 0.0214,
+          "cac": 40.94,
+          "roas": 1.66,
+          "ticket": 67.86
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
@@ -10256,8 +10256,8 @@
           "cliques": 2131.0,
           "pv": 1988.0,
           "ck": 172.0,
-          "vendas": 34,
-          "fat": 2390.09,
+          "vendas": 35,
+          "fat": 2531.61,
           "cpm": 9.86,
           "ctr": 0.0121,
           "cpc": 0.81,
@@ -10265,11 +10265,11 @@
           "cr": 0.9329,
           "cpic": 10.08,
           "vischk": 0.0865,
-          "convchk": 0.1977,
-          "convlp": 0.0171,
-          "cac": 50.98,
-          "roas": 1.38,
-          "ticket": 70.3
+          "convchk": 0.2035,
+          "convlp": 0.0176,
+          "cac": 49.52,
+          "roas": 1.46,
+          "ticket": 72.33
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-23 | Teste de Ads 27",
@@ -10300,8 +10300,8 @@
           "cliques": 1620.0,
           "pv": 1546.0,
           "ck": 152.0,
-          "vendas": 30,
-          "fat": 1957.35,
+          "vendas": 31,
+          "fat": 2012.35,
           "cpm": 17.44,
           "ctr": 0.0181,
           "cpc": 0.96,
@@ -10309,11 +10309,11 @@
           "cr": 0.9543,
           "cpic": 10.26,
           "vischk": 0.0983,
-          "convchk": 0.1974,
-          "convlp": 0.0194,
-          "cac": 51.97,
-          "roas": 1.26,
-          "ticket": 65.25
+          "convchk": 0.2039,
+          "convlp": 0.0201,
+          "cac": 50.29,
+          "roas": 1.29,
+          "ticket": 64.91
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-10-07 | Teste de Leads",
@@ -10388,8 +10388,8 @@
           "cliques": 1086.0,
           "pv": 1011.0,
           "ck": 96.0,
-          "vendas": 19,
-          "fat": 1304.03,
+          "vendas": 22,
+          "fat": 1469.03,
           "cpm": 15.86,
           "ctr": 0.0154,
           "cpc": 1.03,
@@ -10397,11 +10397,11 @@
           "cr": 0.9309,
           "cpic": 11.61,
           "vischk": 0.095,
-          "convchk": 0.1979,
-          "convlp": 0.0188,
-          "cac": 58.66,
-          "roas": 1.17,
-          "ticket": 68.63
+          "convchk": 0.2292,
+          "convlp": 0.0218,
+          "cac": 50.66,
+          "roas": 1.32,
+          "ticket": 66.77
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-23 | Teste de Ads 26",
@@ -12224,8 +12224,8 @@
         "cliques": 8998.0,
         "pv": 8370.0,
         "ck": 754.0,
-        "vendas": 175,
-        "fat": 11984.62,
+        "vendas": 181,
+        "fat": 12401.14,
         "cpm": 13.64,
         "ctr": 0.0147,
         "cpc": 0.93,
@@ -12233,11 +12233,11 @@
         "cr": 0.9302,
         "cpic": 11.05,
         "vischk": 0.0901,
-        "convchk": 0.2188,
-        "convlp": 0.0197,
-        "cac": 47.62,
-        "roas": 1.44,
-        "ticket": 68.48
+        "convchk": 0.2268,
+        "convlp": 0.0204,
+        "cac": 46.04,
+        "roas": 1.49,
+        "ticket": 68.51
       },
       "ads": {
         "gasto": 8332.65,
@@ -12245,8 +12245,8 @@
         "cliques": 8998.0,
         "pv": 8370.0,
         "ck": 754.0,
-        "vendas": 165,
-        "fat": 11338.72,
+        "vendas": 171,
+        "fat": 11755.24,
         "cpm": 13.64,
         "ctr": 0.0147,
         "cpc": 0.93,
@@ -12254,11 +12254,11 @@
         "cr": 0.9302,
         "cpic": 11.05,
         "vischk": 0.0901,
-        "convchk": 0.2188,
-        "convlp": 0.0197,
-        "cac": 50.5,
-        "roas": 1.36,
-        "ticket": 68.72
+        "convchk": 0.2268,
+        "convlp": 0.0204,
+        "cac": 48.73,
+        "roas": 1.41,
+        "ticket": 68.74
       },
       "campanhas": [
         {
@@ -12268,8 +12268,8 @@
           "cliques": 2914.0,
           "pv": 2669.0,
           "ck": 214.0,
-          "vendas": 55,
-          "fat": 3765.11,
+          "vendas": 56,
+          "fat": 3820.11,
           "cpm": 11.09,
           "ctr": 0.0141,
           "cpc": 0.79,
@@ -12277,11 +12277,11 @@
           "cr": 0.9159,
           "cpic": 10.73,
           "vischk": 0.0802,
-          "convchk": 0.257,
-          "convlp": 0.0206,
-          "cac": 41.73,
-          "roas": 1.64,
-          "ticket": 68.46
+          "convchk": 0.2617,
+          "convlp": 0.021,
+          "cac": 40.99,
+          "roas": 1.66,
+          "ticket": 68.22
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-09 | Escala | CostCap",
@@ -12290,8 +12290,8 @@
           "cliques": 2131.0,
           "pv": 1988.0,
           "ck": 172.0,
-          "vendas": 34,
-          "fat": 2390.09,
+          "vendas": 35,
+          "fat": 2531.61,
           "cpm": 9.86,
           "ctr": 0.0121,
           "cpc": 0.81,
@@ -12299,11 +12299,11 @@
           "cr": 0.9329,
           "cpic": 10.08,
           "vischk": 0.0865,
-          "convchk": 0.1977,
-          "convlp": 0.0171,
-          "cac": 50.98,
-          "roas": 1.38,
-          "ticket": 70.3
+          "convchk": 0.2035,
+          "convlp": 0.0176,
+          "cac": 49.52,
+          "roas": 1.46,
+          "ticket": 72.33
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-26 | Repescagem 10 | 37-82v8-80-52v5-83v4",
@@ -12312,8 +12312,8 @@
           "cliques": 1320.0,
           "pv": 1267.0,
           "ck": 118.0,
-          "vendas": 25,
-          "fat": 1591.82,
+          "vendas": 26,
+          "fat": 1646.82,
           "cpm": 17.15,
           "ctr": 0.0186,
           "cpc": 0.92,
@@ -12321,11 +12321,11 @@
           "cr": 0.9598,
           "cpic": 10.29,
           "vischk": 0.0931,
-          "convchk": 0.2119,
-          "convlp": 0.0197,
-          "cac": 48.58,
-          "roas": 1.31,
-          "ticket": 63.67
+          "convchk": 0.2203,
+          "convlp": 0.0205,
+          "cac": 46.71,
+          "roas": 1.36,
+          "ticket": 63.34
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-12-11 | Escala | CostCap | Ads Isolados",
@@ -12334,8 +12334,8 @@
           "cliques": 1086.0,
           "pv": 1011.0,
           "ck": 96.0,
-          "vendas": 19,
-          "fat": 1304.03,
+          "vendas": 22,
+          "fat": 1469.03,
           "cpm": 15.86,
           "ctr": 0.0154,
           "cpc": 1.03,
@@ -12343,11 +12343,11 @@
           "cr": 0.9309,
           "cpic": 11.61,
           "vischk": 0.095,
-          "convchk": 0.1979,
-          "convlp": 0.0188,
-          "cac": 58.66,
-          "roas": 1.17,
-          "ticket": 68.63
+          "convchk": 0.2292,
+          "convlp": 0.0218,
+          "cac": 50.66,
+          "roas": 1.32,
+          "ticket": 66.77
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-23 | Teste de Ads 27",
@@ -14183,6 +14183,15 @@
           "roas": 2.21
         },
         {
+          "nome": "AD52-V5",
+          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
+          "conjunto": "AUTO | ALL | Aberto Adv",
+          "gasto": 619.31,
+          "vendas": 19,
+          "cac": 32.6,
+          "roas": 2.04
+        },
+        {
           "nome": "AD37",
           "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-26 | Repescagem 10 | 37-82v8-80-52v5-83v4",
           "conjunto": "AUTO | ALL | Aberto Adv",
@@ -14190,15 +14199,6 @@
           "vendas": 5,
           "cac": 27.03,
           "roas": 2.03
-        },
-        {
-          "nome": "AD52-V5",
-          "campanha": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-29 | Escala | CostCap | 3",
-          "conjunto": "AUTO | ALL | Aberto Adv",
-          "gasto": 619.31,
-          "vendas": 18,
-          "cac": 34.41,
-          "roas": 1.95
         }
       ],
       "piores_anuncios": [
@@ -16314,8 +16314,8 @@
         "cliques": 103734.0,
         "pv": 94703.0,
         "ck": 8073.0,
-        "vendas": 1719,
-        "fat": 110566.64,
+        "vendas": 1725,
+        "fat": 110983.16,
         "cpm": 12.61,
         "ctr": 0.0143,
         "cpc": 0.88,
@@ -16323,11 +16323,11 @@
         "cr": 0.916,
         "cpic": 11.23,
         "vischk": 0.0852,
-        "convchk": 0.197,
-        "convlp": 0.0168,
-        "cac": 53.12,
-        "roas": 1.21,
-        "ticket": 64.32
+        "convchk": 0.1977,
+        "convlp": 0.0169,
+        "cac": 52.93,
+        "roas": 1.22,
+        "ticket": 64.34
       },
       "ads": {
         "gasto": 91310.56,
@@ -16335,8 +16335,8 @@
         "cliques": 103734.0,
         "pv": 94703.0,
         "ck": 8073.0,
-        "vendas": 1592,
-        "fat": 102886.5,
+        "vendas": 1598,
+        "fat": 103303.02,
         "cpm": 12.61,
         "ctr": 0.0143,
         "cpc": 0.88,
@@ -16344,11 +16344,11 @@
         "cr": 0.916,
         "cpic": 11.23,
         "vischk": 0.0852,
-        "convchk": 0.197,
-        "convlp": 0.0168,
-        "cac": 57.36,
+        "convchk": 0.1977,
+        "convlp": 0.0169,
+        "cac": 57.14,
         "roas": 1.13,
-        "ticket": 64.63
+        "ticket": 64.65
       },
       "campanhas": [
         {
@@ -16556,8 +16556,8 @@
           "cliques": 3125.0,
           "pv": 2855.0,
           "ck": 239.0,
-          "vendas": 60,
-          "fat": 4084.33,
+          "vendas": 61,
+          "fat": 4139.33,
           "cpm": 11.25,
           "ctr": 0.0141,
           "cpc": 0.8,
@@ -16565,11 +16565,11 @@
           "cr": 0.9136,
           "cpic": 10.45,
           "vischk": 0.0837,
-          "convchk": 0.251,
-          "convlp": 0.021,
-          "cac": 41.62,
-          "roas": 1.64,
-          "ticket": 68.07
+          "convchk": 0.2552,
+          "convlp": 0.0214,
+          "cac": 40.94,
+          "roas": 1.66,
+          "ticket": 67.86
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-09-02 | Teste de Ads 2",
@@ -16688,8 +16688,8 @@
           "cliques": 2131.0,
           "pv": 1988.0,
           "ck": 172.0,
-          "vendas": 34,
-          "fat": 2390.09,
+          "vendas": 35,
+          "fat": 2531.61,
           "cpm": 9.86,
           "ctr": 0.0121,
           "cpc": 0.81,
@@ -16697,11 +16697,11 @@
           "cr": 0.9329,
           "cpic": 10.08,
           "vischk": 0.0865,
-          "convchk": 0.1977,
-          "convlp": 0.0171,
-          "cac": 50.98,
-          "roas": 1.38,
-          "ticket": 70.3
+          "convchk": 0.2035,
+          "convlp": 0.0176,
+          "cac": 49.52,
+          "roas": 1.46,
+          "ticket": 72.33
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-11-04 | Teste de Ads 20",
@@ -16776,8 +16776,8 @@
           "cliques": 1620.0,
           "pv": 1546.0,
           "ck": 152.0,
-          "vendas": 30,
-          "fat": 1957.35,
+          "vendas": 31,
+          "fat": 2012.35,
           "cpm": 17.44,
           "ctr": 0.0181,
           "cpc": 0.96,
@@ -16785,11 +16785,11 @@
           "cr": 0.9543,
           "cpic": 10.26,
           "vischk": 0.0983,
-          "convchk": 0.1974,
-          "convlp": 0.0194,
-          "cac": 51.97,
-          "roas": 1.26,
-          "ticket": 65.25
+          "convchk": 0.2039,
+          "convlp": 0.0201,
+          "cac": 50.29,
+          "roas": 1.29,
+          "ticket": 64.91
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-10-12 | Teste de Ads 16",
@@ -16952,8 +16952,8 @@
           "cliques": 1086.0,
           "pv": 1011.0,
           "ck": 96.0,
-          "vendas": 19,
-          "fat": 1304.03,
+          "vendas": 22,
+          "fat": 1469.03,
           "cpm": 15.86,
           "ctr": 0.0154,
           "cpc": 1.03,
@@ -16961,11 +16961,11 @@
           "cr": 0.9309,
           "cpic": 11.61,
           "vischk": 0.095,
-          "convchk": 0.1979,
-          "convlp": 0.0188,
-          "cac": 58.66,
-          "roas": 1.17,
-          "ticket": 68.63
+          "convchk": 0.2292,
+          "convlp": 0.0218,
+          "cac": 50.66,
+          "roas": 1.32,
+          "ticket": 66.77
         },
         {
           "nome": "EPN | E4-VEN | P1-FRIO | CBO | 2026-09-16 | CostCap | Escala | F2 - V5",
